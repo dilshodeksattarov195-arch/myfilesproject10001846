@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricscender",
+        "uuid": 12840776,
+        "checksum": "94uen"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
